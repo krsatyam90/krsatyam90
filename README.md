@@ -6,6 +6,16 @@ I work on the decisions that follow a model prediction. Which payment needs a hu
 
 [Explore my product portfolio](https://github.com/krsatyam90/product-portfolio) · [ClearTrace case study](https://github.com/krsatyam90/product-portfolio/blob/main/projects/cleartrace/case-study.pdf)
 
+## Seven interactive case studies
+
+[Browse the simulations](https://github.com/krsatyam90/product-portfolio#decision-labs) · [Read the illustrated collection](https://github.com/krsatyam90/product-portfolio/blob/main/Portfolio-Field-Studies.pdf)
+
+Three places to start with the simulated data
+
+- [Dispute Desk](https://github.com/krsatyam90/product-portfolio/tree/main/projects/dispute-desk) — Two people have eight cases to review. What changes if the next deadline determines the queue?
+- [Site Signal](https://github.com/krsatyam90/product-portfolio/tree/main/projects/site-signal) — A model gets 939 of 1,000 examples right. At the smallest site, it gets 12 of 20 right. Would you expand the rollout?
+- [Voice Map](https://github.com/krsatyam90/product-portfolio/tree/main/projects/voice-map) — Thirteen login complaints come from two accounts. How much weight should repeated messages carry?
+
 ## Selected engineering projects
 
 | Project | Question I explore |
