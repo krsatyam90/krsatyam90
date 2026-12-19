@@ -6,6 +6,12 @@ I work on the decisions that follow a model prediction. Which payment needs a hu
 
 [Explore my product portfolio](https://github.com/krsatyam90/product-portfolio) · [ClearTrace case study](https://github.com/krsatyam90/product-portfolio/blob/main/projects/cleartrace/case-study.pdf)
 
+## Would I ship the model?
+
+**[Queue Sense](https://github.com/krsatyam90/product-portfolio/tree/main/projects/queue-sense)** · I would keep a manual queue for tickets with too little evidence. Try increasing the routing threshold and see how much work shifts to reviewers.
+
+**[Forecast Bench](https://github.com/krsatyam90/product-portfolio/tree/main/projects/forecast-bench)** · I compared a rolling regression with the last published exchange rate. The simpler approach had lower average error on the saved test window. The demo lets you challenge that result with a different window.
+
 ## Seven interactive case studies
 
 [Browse the simulations](https://github.com/krsatyam90/product-portfolio#decision-labs) · [Read the illustrated collection](https://github.com/krsatyam90/product-portfolio/blob/main/Portfolio-Field-Studies.pdf)
