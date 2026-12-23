@@ -1,37 +1,29 @@
 # Kumar Satyam Tanti
 
-**AI and technical product management · Bengaluru, India**
+I’m a machine learning engineer in Bengaluru moving into product management. My background is in automotive testing, automation and document search. I’m interested in how people use a model’s output, especially when they have good reasons to question it.
 
-I work on the decisions that follow a model prediction. Which payment needs a human review? When should a vehicle software release wait? How can someone check an answer against its source?
+[Product portfolio](https://github.com/krsatyam90/product-portfolio) · [LinkedIn](https://www.linkedin.com/in/satyam-gangwal/)
 
-[Explore my product portfolio](https://github.com/krsatyam90/product-portfolio) · [ClearTrace case study](https://github.com/krsatyam90/product-portfolio/blob/main/projects/cleartrace/case-study.pdf)
+## Three projects I’d start with
 
-## Would I ship the model?
+**[Fifteen or fifty?](https://github.com/krsatyam90/product-portfolio/tree/main/projects/fifteen-or-fifty)**
 
-**[Queue Sense](https://github.com/krsatyam90/product-portfolio/tree/main/projects/queue-sense)** · I would keep a manual queue for tickets with too little evidence. Try increasing the routing threshold and see how much work shifts to reviewers.
+A shopkeeper orders 15 cartons. The app hears 50 with high confidence. I tried four rules for asking her to confirm the order. One caught three of the four mistakes in my sample while interrupting six of twelve orders.
 
-**[Forecast Bench](https://github.com/krsatyam90/product-portfolio/tree/main/projects/forecast-bench)** · I compared a rolling regression with the last published exchange rate. The simpler approach had lower average error on the saved test window. The demo lets you challenge that result with a different window.
+**[Before the fork](https://github.com/krsatyam90/product-portfolio/tree/main/projects/before-the-fork)**
 
-## Seven interactive case studies
+You’re underground, the network drops, and the platform splits into two exits. I prototyped the last instruction I’d want to see and tested when the app should stop trusting it.
 
-[Browse the simulations](https://github.com/krsatyam90/product-portfolio#decision-labs) · [Read the illustrated collection](https://github.com/krsatyam90/product-portfolio/blob/main/Portfolio-Field-Studies.pdf)
+**[ClearTrace](https://github.com/krsatyam90/product-portfolio/tree/main/projects/cleartrace)**
 
-Three places to start with the simulated data
+When a bill is due today and the bank has already debited the customer, what can a payment app safely say? I designed a receipt and a review queue around that question.
 
-- [Dispute Desk](https://github.com/krsatyam90/product-portfolio/tree/main/projects/dispute-desk) — Two people have eight cases to review. What changes if the next deadline determines the queue?
-- [Site Signal](https://github.com/krsatyam90/product-portfolio/tree/main/projects/site-signal) — A model gets 939 of 1,000 examples right. At the smallest site, it gets 12 of 20 right. Would you expand the rollout?
-- [Voice Map](https://github.com/krsatyam90/product-portfolio/tree/main/projects/voice-map) — Thirteen login complaints come from two accounts. How much weight should repeated messages carry?
+These are independent studies. The orders, journeys and transactions are simulated.
 
-## Selected engineering projects
+## Engineering work
 
-| Project | Question I explore |
-| --- | --- |
-| [PMPilot](https://github.com/krsatyam90/PM_Pilot-Demo) | Which blockers need a decision before the next status meeting? |
-| [AgentTest AI](https://github.com/krsatyam90/Automated-Test-Case-Generation-Infotainment-Systems-) | Can a reviewer trace a failed infotainment test back to the requirement? |
-| [Document Intelligence](https://github.com/krsatyam90/LLM-Powered-Document-Intelligence-Platform) | When should a document assistant decline to answer? |
-| [GemmaDoc](https://github.com/krsatyam90/Generative-Q-A-Interactive-Document-Assistant) | Can a reader verify a PDF answer without rereading the entire document? |
-| [Renewable Energy Optimization](https://github.com/krsatyam90/Renewable-Energy-Optimization) | How should forecast uncertainty affect a storage decision? |
+- [Document Intelligence](https://github.com/krsatyam90/LLM-Powered-Document-Intelligence-Platform) flags conflicting policy excerpts for review.
+- [PMPilot](https://github.com/krsatyam90/PM_Pilot-Demo) turns project notes into a draft with sentence references.
+- [Infotainment QA](https://github.com/krsatyam90/Automated-Test-Case-Generation-Infotainment-Systems-) turns a requirement into a set of checks for a test engineer.
 
-## How I evaluate product ideas
-
-I start with a user decision, build the smallest prototype that makes the trade-off visible, and compare it with a simple baseline. I label synthetic results and separate them from customer outcomes.
+I’m open to associate, technical and AI product roles in Bengaluru and remote roles in India.
